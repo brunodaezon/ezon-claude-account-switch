@@ -1,0 +1,21 @@
+# Python compiled artifacts (embed absolute paths / usernames — never ship)
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime state — never commit. Holds your real account UUIDs / emails.
+# Default location is ~/.claude/account-switch (outside this repo); these globs are
+# defense-in-depth in case ACCOUNT_SWITCH_HOME points somewhere inside the repo.
+account-switch/
+.account-switch/
+accounts.json
+master/
+backups/
+groups/
+ui-state/
+inventory.html
+inventory.json
+resume-sheet.md
+
+# macOS
+.DS_Store
